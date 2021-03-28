@@ -1,0 +1,1 @@
+# Setting up a CI pipeline for a C#/Blazor (.Net Core) solution
